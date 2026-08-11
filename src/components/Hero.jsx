@@ -9,7 +9,7 @@ export default function Hero() {
       <div className="hero-inner">
         <div className="hero-eyebrow mono">
           <Sparkles size={13} strokeWidth={2} />
-          <span>Base Builder · Base Sepolia</span>
+          <span>Base Builder · Base Mainnet</span>
         </div>
 
         <h1 className="hero-title">

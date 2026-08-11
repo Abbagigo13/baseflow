@@ -20,7 +20,7 @@ export default function Nav({ address, balance, network, connecting, error, conn
           </div>
           {address ? (
             <div className="wallet-info">
-              <div className="wallet-network mono">{network || "Base Sepolia"}</div>
+              <div className="wallet-network mono">{network || "Base Mainnet"}</div>
               <div className="wallet-address mono">
                 {address.slice(0, 6)}...{address.slice(-4)} · {Number(balance).toFixed(4)} ETH
               </div>

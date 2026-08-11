@@ -1,6 +1,6 @@
 import { useState, useCallback } from "react";
 import { BrowserProvider, formatEther } from "ethers";
-import { BASE_SEPOLIA } from "./chain";
+import { BASE_NETWORK } from "./chain";
 
 export function useWallet() {
   const [address, setAddress] = useState(null);
@@ -21,17 +21,17 @@ export function useWallet() {
       const accounts = await provider.send("eth_requestAccounts", []);
       const net = await provider.getNetwork();
 
-      if (net.chainId !== 84532n) {
+      if (net.chainId !== 8453n) {
         try {
           await window.ethereum.request({
             method: "wallet_switchEthereumChain",
-            params: [{ chainId: BASE_SEPOLIA.chainIdHex }],
+            params: [{ chainId: BASE_NETWORK.chainIdHex }],
           });
         } catch (switchErr) {
           if (switchErr.code === 4902) {
             await window.ethereum.request({
               method: "wallet_addEthereumChain",
-              params: [BASE_SEPOLIA],
+              params: [BASE_NETWORK],
             });
           }
         }
@@ -43,7 +43,7 @@ export function useWallet() {
 
       setAddress(accounts[0]);
       setBalance(formatEther(bal));
-      setNetwork(finalNet.name === "unknown" ? "Base Sepolia" : finalNet.name);
+      setNetwork(finalNet.name === "unknown" ? "Base" : finalNet.name);
     } catch (e) {
       setError(e.message?.slice(0, 80) || "Connection failed.");
     } finally {

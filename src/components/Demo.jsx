@@ -98,7 +98,7 @@ export default function Demo({ address }) {
       <div className="demo-inner">
         <div className="section-heading">
           <span className="section-eyebrow mono">Live demo</span>
-          <h2 className="section-title">Try it on Base Sepolia.</h2>
+          <h2 className="section-title">Try it on Base Mainnet.</h2>
           <p className="section-sub">
             Connect a wallet, run the agent, and settle a real on-chain USDC payment.
           </p>
@@ -159,11 +159,11 @@ export default function Demo({ address }) {
                 <div className="settled-box">
                   <span className="settled-row">
                     <span className="settled-dot" />
-                    Payment settled on Base Sepolia · service executing
+                    Payment settled on Base Mainnet · service executing
                   </span>
                   {txHash && (
                     <a
-                      href={`https://sepolia.basescan.org/tx/${txHash}`}
+                      href={`https://basescan.org/tx/${txHash}`}
                       target="_blank"
                       rel="noreferrer"
                       className="tx-link"

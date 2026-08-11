@@ -10,7 +10,7 @@ export default function Footer() {
           <a href="https://github.com/Abbagigo13/Baseflow" target="_blank" rel="noreferrer">
             GitHub
           </a>
-          <a href="https://sepolia.basescan.org" target="_blank" rel="noreferrer">
+          <a href="https://basescan.org" target="_blank" rel="noreferrer">
             BaseScan
           </a>
           <span>x402-ready · MVP demo</span>

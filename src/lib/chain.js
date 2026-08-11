@@ -1,5 +1,5 @@
-// Base Sepolia native USDC (Circle-issued, verify at developers.circle.com)
-export const USDC_ADDRESS = "0x036CbD53842c5426634e7929541eC2318f3dCF7e";
+// Base mainnet native USDC (Circle-issued, verify at developers.circle.com)
+export const USDC_ADDRESS = "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913";
 export const USDC_DECIMALS = 6;
 export const ERC20_ABI = [
   "function approve(address spender, uint256 amount) external returns (bool)",
@@ -7,17 +7,23 @@ export const ERC20_ABI = [
   "function balanceOf(address account) external view returns (uint256)",
 ];
 
-// Set this once you deploy contracts/BaseFlowMarketplace.sol to Base Sepolia.
-// Until then, payments go directly to the provider wallet (no escrow/tracking).
-export const MARKETPLACE_ADDRESS = "0xFb430BbC236b2FAcDB11c81d79eE551DFad14AF7";
+// Set this once you deploy contracts/BaseFlowMarketplace.sol to Base mainnet.
+export const MARKETPLACE_ADDRESS = "0x5484c5D38E05297dF3ac7ddce83796Af6dA827e7";
 export const MARKETPLACE_ABI = [
   "function payForService(uint256 serviceId) external returns (uint256)",
 ];
 
 // Set this once you've registered on base.dev → Settings → Builder Code.
-// Leave null to send transactions without attribution.
 export const BUILDER_CODE = "bc_zqhtknkb";
 
+export const BASE_NETWORK = {
+  chainIdHex: "0x2105", // 8453
+  chainName: "Base",
+  nativeCurrency: { name: "Ether", symbol: "ETH", decimals: 18 },
+  rpcUrls: ["https://mainnet.base.org"],
+  blockExplorerUrls: ["https://basescan.org"],
+};
+// Kept for reference / local testing without spending real funds.
 export const BASE_SEPOLIA = {
   chainIdHex: "0x14a34",
   chainName: "Base Sepolia",
