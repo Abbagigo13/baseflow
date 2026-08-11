@@ -9,7 +9,7 @@ export const ERC20_ABI = [
 
 // Set this once you deploy contracts/BaseFlowMarketplace.sol to Base Sepolia.
 // Until then, payments go directly to the provider wallet (no escrow/tracking).
-export const MARKETPLACE_ADDRESS = null; // e.g. "0xYourDeployedContractAddress"
+export const MARKETPLACE_ADDRESS = "0xFb430BbC236b2FAcDB11c81d79eE551DFad14AF7";
 export const MARKETPLACE_ABI = [
   "function payForService(uint256 serviceId) external returns (uint256)",
 ];

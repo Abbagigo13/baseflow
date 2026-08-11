@@ -4,7 +4,7 @@ const STEPS = [
   {
     icon: MessageSquare,
     title: "Describe the request",
-    body: "Tell the agent what you need in plain language — no need to know which provider offers it or what it costs.",
+    body: "Tell the agent what you need in plain language-no need to know which provider offers it or what it costs.",
   },
   {
     icon: ListChecks,

@@ -9,7 +9,7 @@ export default function Hero() {
       <div className="hero-inner">
         <div className="hero-eyebrow mono">
           <Sparkles size={13} strokeWidth={2} />
-          <span>Base Builder Grant · Base Sepolia</span>
+          <span>Base Builder · Base Sepolia</span>
         </div>
 
         <h1 className="hero-title">
@@ -21,7 +21,7 @@ export default function Hero() {
         <p className="hero-sub">
           BaseFlow is a marketplace where an agent takes a plain-language request,
           finds matching providers, ranks them by price and latency, and settles
-          payment in USDC on Base — with no manual checkout in between.
+          payment in USDC on Base-with no manual checkout in between.
         </p>
 
         <div className="hero-actions">
